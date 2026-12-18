@@ -128,3 +128,9 @@ adb install -r build/outputs/apk/debug/kdeconnect-android-debug.apk
 * **GDPR & Local-First Processing**: All device discovery, pairing certificates, clipboard payloads, and file transfers execute locally over encrypted LAN or Bluetooth sockets. The application collects zero telemetry and initiates zero outbound analytics connections.
 * **Vulnerability Disclosure**: See [SECURITY.md](SECURITY.md) for EU Cyber Resilience Act (CRA) reporting procedures.
 * **License**: Distributed under the GNU General Public License v2.0 or v3.0 (`GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL`). See [COPYING](COPYING) and [LICENSES](LICENSES) for full license texts.
+
+---
+
+<p align="center">
+  <a href="https://lounge.ai/@antux912012"><img src="https://lounge.ai/api/badge/antux912012" alt="Antonio De Gaetano on AI Lounge" height="28"></a>
+</p>
